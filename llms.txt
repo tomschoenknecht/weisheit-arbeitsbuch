@@ -23,3 +23,8 @@ Autor: Tom Schönknecht. Sprache: Deutsch.
 - Kapitel 10: Entscheiden aus Weisheit
 - Kapitel 11: Die eigene Praxis gestalten
 - Kapitel 12: Weiter gehen
+
+## Ratgeber
+
+- [Angst im Körper spüren: ein Bodyscan in fünf Minuten](https://tomschoenknecht.github.io/weisheit-arbeitsbuch/ratgeber/angst-im-koerper-bodyscan/): Angst zeigt sich in Atem, Bauch und Schultern. Ein kurzer Bodyscan hilft, sie wahrzunehmen, ohne ihr ausgeliefert zu sein.
+- [Die innere Stimme der Angst erkennen und ihr antworten](https://tomschoenknecht.github.io/weisheit-arbeitsbuch/ratgeber/innere-stimme-der-angst/): Angst spricht in alten, vertrauten Sätzen. Eine Übung in fünf Minuten zeigt, wie du sie hörst, ohne ihr sofort zu gehorchen.
