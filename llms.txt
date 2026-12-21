@@ -26,5 +26,6 @@ Autor: Tom Schönknecht. Sprache: Deutsch.
 
 ## Ratgeber
 
+- [Angst, die falsche Entscheidung zu treffen: eine Übung](https://tomschoenknecht.github.io/weisheit-arbeitsbuch/ratgeber/angst-falsche-entscheidung/): Du drehst dich seit Wochen im Kreis und kannst dich nicht entscheiden? Eine Übung mit Stift und Papier führt dich zu einem kleinen nächsten Schritt.
 - [Angst im Körper spüren: ein Bodyscan in fünf Minuten](https://tomschoenknecht.github.io/weisheit-arbeitsbuch/ratgeber/angst-im-koerper-bodyscan/): Angst zeigt sich in Atem, Bauch und Schultern. Ein kurzer Bodyscan hilft, sie wahrzunehmen, ohne ihr ausgeliefert zu sein.
 - [Die innere Stimme der Angst erkennen und ihr antworten](https://tomschoenknecht.github.io/weisheit-arbeitsbuch/ratgeber/innere-stimme-der-angst/): Angst spricht in alten, vertrauten Sätzen. Eine Übung in fünf Minuten zeigt, wie du sie hörst, ohne ihr sofort zu gehorchen.
